@@ -7,13 +7,13 @@ from fredapi import Fred
 from datetime import datetime, timedelta
 import os
 
+# -----------------------------
+# SAFE WORKING DIRECTORY
+# -----------------------------
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+os.chdir(BASE_DIR)
 
 st.write("RUNNING UPDATED VERSION — NO to_frame()")
-
-# -----------------------------
-# WORKING DIRECTORY
-# -----------------------------
-os.chdir(r"C:\Users\reza9\OneDrive - Ball State University\CAPE\Website")
 
 # -----------------------------
 # CONFIG
@@ -192,3 +192,8 @@ else:
 # FOOTER
 # -----------------------------
 st.caption("Data: Yahoo Finance, FRED | Updated automatically every 3 minutes")
+
+
+
+# cd "C:\Users\reza9\OneDrive - Ball State University\CAPE\Website"
+# streamlit run dashboard_1a.py
